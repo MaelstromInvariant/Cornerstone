@@ -17,7 +17,7 @@ Spent the day drawing out the schematics for my dev board. I still haven't done 
 
 I added the flash memory and the WS2812 LED in the schematics
 
-[<img width="1040" height="708" alt="image" src="" />](https://lapse.hackclub.com/timelapse/1Fnhbs-HsqpX)
+(https://lapse.hackclub.com/timelapse/1Fnhbs-HsqpX)
 
 
 **Total time spent: 15 minutes**
