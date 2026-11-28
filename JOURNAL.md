@@ -69,6 +69,8 @@ https://lapse.hackclub.com/timelapse/N-14rUSEDBif
 The PCB looked too messy and it didn't look "custom enough"; So, I redesigned the PCB, I switched the PCB from a rectangular design to an octagonal design
 
 https://lapse.hackclub.com/timelapse/Z7_MtLKy0lnf
+<img width="1733" height="1007" alt="image" src="https://github.com/user-attachments/assets/474705af-0e79-4383-a290-886954b02ec5" />
+
 
 
 
