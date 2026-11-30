@@ -48,28 +48,28 @@ I began with routing the PCB; Routed the GPIO pins
 https://lapse.hackclub.com/timelapse/QiI3rz_VjXvd
 <img width="1732" height="1012" alt="image" src="https://github.com/user-attachments/assets/10f9d585-8fa3-4db2-873f-a4c58cf75092" />
 
-
-
 **Total time spent: 1 hour **
 
 # October 6: PCB - Routed the USB receptacle and the decoupling capacitors
 I began with routing the PCB; Routed the GPIO pins
 
 https://lapse.hackclub.com/timelapse/4_I9vLfFydIR
+<img width="1731" height="917" alt="image" src="https://github.com/user-attachments/assets/c934a425-2316-478e-bdbc-37d7276c0e7f" />
 
+**Total time spent: 20 minutes **
 
-**Total time spent: 35 minutes **
 
 # October 9: PCB - Failure; Rerouted PCB
 I was unable to route the PCB with just too layers and so I had to reroute it in a different layout T_T
 
 https://lapse.hackclub.com/timelapse/N-14rUSEDBif
-
+<img width="1736" height="958" alt="image" src="https://github.com/user-attachments/assets/eb9be66d-6da6-4b3f-aef8-ad7d0abb53fd" />
 
 **Total time spent: 35 minutes **
 
+
 # November 10: PCB - Failure; Changed design
-The PCB looked too messy and it didn't look "custom enough"; So, I redesigned the PCB, I switched the PCB from a rectangular design to an octagonal design
+The PCB looked too messy, it was impossible to wire the decoupling capactiors that way and it didn't look "custom enough"; So, I redesigned the PCB, I switched the PCB from a rectangular design to an octagonal design
 
 https://lapse.hackclub.com/timelapse/Z7_MtLKy0lnf
 <img width="1733" height="1007" alt="image" src="https://github.com/user-attachments/assets/474705af-0e79-4383-a290-886954b02ec5" />
