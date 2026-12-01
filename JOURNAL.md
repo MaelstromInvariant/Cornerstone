@@ -75,21 +75,48 @@ https://lapse.hackclub.com/timelapse/Z7_MtLKy0lnf
 <img width="1733" height="1007" alt="image" src="https://github.com/user-attachments/assets/474705af-0e79-4383-a290-886954b02ec5" />
 
 
-# October 9: PCB - Failure; Rerouted PCB
+#November 16: PCB - PCB GPIO Progress
 I was unable to route the PCB with just too layers and so I had to reroute it in a different layout T_T
 
-https://lapse.hackclub.com/timelapse/N-14rUSEDBif
+https://lapse.hackclub.com/timelapse/SYxDlPIUUe2-
+<img width="1718" height="961" alt="image" src="https://github.com/user-attachments/assets/84fa12b0-029c-41a5-8e28-984dcd42435c" />
 
+**Total time spent: 30 minutes **
+
+
+#November 17: Routed the decoupling capacitors, the USB receptacle and the flash memory
+I routed the decoupling capacitors (I still feel there is room for improvement here), the USB Receptacle and the flash memory.
+
+https://lapse.hackclub.com/timelapse/8WC-aK47WJ0Y
+<img width="1745" height="1001" alt="image" src="https://github.com/user-attachments/assets/a8ba42b9-4904-4f83-b74d-c139b46408b9" />
+
+**Total time spent: 50 minutes **
+
+
+#November 18: Routed the remaining components
+I routed the remaining components. It was actually very fun and I learnt how to add copper pours in the PCB. I also improved some connections. It already looks exactly like I imagined :)
+
+https://lapse.hackclub.com/timelapse/e0BhHkyJ2MX8
+<img width="1717" height="910" alt="image" src="https://github.com/user-attachments/assets/9296b247-9c1c-462b-91b1-09b29dbab0fe" />
+
+**Total time spent: 1 hour 5 minutes**
+
+
+#November 20: Fixed Via placement
+I fixed the Via placement and improved the RP2040'S external power pin connections.
+
+https://lapse.hackclub.com/timelapse/Z3mgxi2gviRY
+<img width="1730" height="983" alt="image" src="https://github.com/user-attachments/assets/fbe741fd-51c0-4cc5-bdce-fe224d91be06" />
+
+**Total time spent: 20 minutes **
+
+
+#November 21: Added labels and improved the overall aesthetic of the PCB
+I labelled the pins for the convenience of the user and further improved the power pins and decoupling capacitor placement.
+
+https://lapse.hackclub.com/timelapse/1leFL7pooTw6
+<img width="1730" height="952" alt="image" src="https://github.com/user-attachments/assets/977f7d62-f682-4db7-8500-39b97c65df93" />
 
 **Total time spent: 35 minutes **
-
-
-
-
-
-
-
-
-
 
 
