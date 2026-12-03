@@ -76,7 +76,7 @@ https://lapse.hackclub.com/timelapse/Z7_MtLKy0lnf
 
 **Total time spent: 40 minutes**
 
-#November 16: PCB - PCB GPIO Progress
+# November 16: PCB - PCB GPIO Progress
 I was unable to route the PCB with just too layers and so I had to reroute it in a different layout T_T
 
 https://lapse.hackclub.com/timelapse/SYxDlPIUUe2-
@@ -85,7 +85,7 @@ https://lapse.hackclub.com/timelapse/SYxDlPIUUe2-
 **Total time spent: 30 minutes**
 
 
-#November 17: Routed the decoupling capacitors, the USB receptacle and the flash memory
+# November 17: Routed the decoupling capacitors, the USB receptacle and the flash memory
 I routed the decoupling capacitors (I still feel there is room for improvement here), the USB Receptacle and the flash memory.
 
 https://lapse.hackclub.com/timelapse/8WC-aK47WJ0Y
@@ -94,7 +94,7 @@ https://lapse.hackclub.com/timelapse/8WC-aK47WJ0Y
 **Total time spent: 50 minutes**
 
 
-#November 18: Routed the remaining components
+# November 18: Routed the remaining components
 I routed the remaining components. It was actually very fun and I learnt how to add copper pours in the PCB. I also improved some connections. It already looks exactly like I imagined :)
 
 https://lapse.hackclub.com/timelapse/e0BhHkyJ2MX8
@@ -103,7 +103,7 @@ https://lapse.hackclub.com/timelapse/e0BhHkyJ2MX8
 **Total time spent: 1 hour 5 minutes**
 
 
-#November 20: Fixed Via placement
+# November 20: Fixed Via placement
 I fixed the Via placement and improved the RP2040'S external power pin connections.
 
 https://lapse.hackclub.com/timelapse/Z3mgxi2gviRY
@@ -112,7 +112,7 @@ https://lapse.hackclub.com/timelapse/Z3mgxi2gviRY
 **Total time spent: 20 minutes**
 
 
-#November 21: Added labels and improved the overall aesthetic of the PCB
+# November 21: Added labels and improved the overall aesthetic of the PCB
 I labelled the pins for the convenience of the user and further improved the power pins and decoupling capacitor placement.
 
 https://lapse.hackclub.com/timelapse/1leFL7pooTw6
@@ -121,7 +121,7 @@ https://lapse.hackclub.com/timelapse/1leFL7pooTw6
 **Total time spent: 35 minutes**
 
 
-#November 23: Fixed Footprint Errors
+# November 23: Fixed Footprint Errors
 Turns out I was using the incorrectly sized capacitors all along. So, I resolved footprint and upgraded the PCB accordingly 
 
 https://lapse.hackclub.com/timelapse/iPWIjJbky0l7
@@ -130,7 +130,7 @@ https://lapse.hackclub.com/timelapse/iPWIjJbky0l7
 **Total time spent: 35 minutes**
 
 
-#November 26: Finishing touches
+# November 26: Finishing touches
 I made some finishing touches, rerouted the capacitors because Claude advised me that the traces were a bit too long unnecessarily and they were all connected to the same pins.
 I finished it today and OMG it looks so cool!!!
 
