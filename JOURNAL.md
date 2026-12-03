@@ -39,7 +39,7 @@ I arranged the components to make the dev board more compact and look clean so t
 https://lapse.hackclub.com/timelapse/eGDkVvtnzVmR
 <img width="1717" height="960" alt="image" src="https://github.com/user-attachments/assets/0467108d-cb3a-42fa-8d24-0bd88631cfdd" />
 
-**Total time spent: 10 minutes **
+**Total time spent: 10 minutes**
 
 
 # October 5: PCB -Started with routing the PCB
@@ -48,7 +48,7 @@ I began with routing the PCB; Routed the GPIO pins
 https://lapse.hackclub.com/timelapse/QiI3rz_VjXvd
 <img width="1732" height="1012" alt="image" src="https://github.com/user-attachments/assets/10f9d585-8fa3-4db2-873f-a4c58cf75092" />
 
-**Total time spent: 1 hour **
+**Total time spent: 1 hour**
 
 # October 6: PCB - Routed the USB receptacle and the decoupling capacitors
 I began with routing the PCB; Routed the GPIO pins
@@ -56,7 +56,7 @@ I began with routing the PCB; Routed the GPIO pins
 https://lapse.hackclub.com/timelapse/4_I9vLfFydIR
 <img width="1731" height="917" alt="image" src="https://github.com/user-attachments/assets/c934a425-2316-478e-bdbc-37d7276c0e7f" />
 
-**Total time spent: 20 minutes **
+**Total time spent: 20 minutes**
 
 
 # October 9: PCB - Failure; Rerouted PCB
@@ -65,7 +65,7 @@ I was unable to route the PCB with just too layers and so I had to reroute it in
 https://lapse.hackclub.com/timelapse/N-14rUSEDBif
 <img width="1736" height="958" alt="image" src="https://github.com/user-attachments/assets/eb9be66d-6da6-4b3f-aef8-ad7d0abb53fd" />
 
-**Total time spent: 35 minutes **
+**Total time spent: 35 minutes**
 
 
 # November 10: PCB - Failure; Changed design
@@ -81,7 +81,7 @@ I was unable to route the PCB with just too layers and so I had to reroute it in
 https://lapse.hackclub.com/timelapse/SYxDlPIUUe2-
 <img width="1718" height="961" alt="image" src="https://github.com/user-attachments/assets/84fa12b0-029c-41a5-8e28-984dcd42435c" />
 
-**Total time spent: 30 minutes **
+**Total time spent: 30 minutes**
 
 
 #November 17: Routed the decoupling capacitors, the USB receptacle and the flash memory
@@ -90,7 +90,7 @@ I routed the decoupling capacitors (I still feel there is room for improvement h
 https://lapse.hackclub.com/timelapse/8WC-aK47WJ0Y
 <img width="1745" height="1001" alt="image" src="https://github.com/user-attachments/assets/a8ba42b9-4904-4f83-b74d-c139b46408b9" />
 
-**Total time spent: 50 minutes **
+**Total time spent: 50 minutes**
 
 
 #November 18: Routed the remaining components
@@ -108,7 +108,7 @@ I fixed the Via placement and improved the RP2040'S external power pin connectio
 https://lapse.hackclub.com/timelapse/Z3mgxi2gviRY
 <img width="1730" height="983" alt="image" src="https://github.com/user-attachments/assets/fbe741fd-51c0-4cc5-bdce-fe224d91be06" />
 
-**Total time spent: 20 minutes **
+**Total time spent: 20 minutes**
 
 
 #November 21: Added labels and improved the overall aesthetic of the PCB
@@ -117,7 +117,7 @@ I labelled the pins for the convenience of the user and further improved the pow
 https://lapse.hackclub.com/timelapse/1leFL7pooTw6
 <img width="1730" height="952" alt="image" src="https://github.com/user-attachments/assets/977f7d62-f682-4db7-8500-39b97c65df93" />
 
-**Total time spent: 35 minutes **
+**Total time spent: 35 minutes**
 
 
 #November 23: Fixed Footprint Errors
@@ -126,7 +126,7 @@ Turns out I was using the incorrectly sized capacitors all along. So, I resolved
 https://lapse.hackclub.com/timelapse/iPWIjJbky0l7
 <img width="1732" height="1007" alt="image" src="https://github.com/user-attachments/assets/9cef95d5-12ec-40cc-a411-d1a08e5209ae" />
 
-**Total time spent: 35 minutes **
+**Total time spent: 35 minutes**
 
 
 #November 26: Finishing touches
@@ -136,6 +136,6 @@ I finished it today and OMG it looks so cool!!!
 https://lapse.hackclub.com/timelapse/wgSfATKROQsB
 <img width="617" height="641" alt="image" src="https://github.com/user-attachments/assets/dabbc9ee-5483-42eb-8b96-80151a9564d8" />
 
-**Total time spent: 15 minutes **
+**Total time spent: 15 minutes**
 
 
