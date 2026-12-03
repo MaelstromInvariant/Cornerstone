@@ -1,0 +1,19 @@
+﻿References,Quantity per board,Value / device,KiCad footprint,Description,Manufacturer,Manufacturer part number,Populate,Sourcing status,Selection note
+"C1, C10",2,1 µF,Capacitor_SMD:C_0402_1005Metric,Unpolarized capacitor,,,Yes,MPN not specified,
+"C2, C3, C4, C5, C6, C7, C8, C9, C11, C12, C17",11,100 nF,Capacitor_SMD:C_0402_1005Metric,Unpolarized capacitor,,,Yes,MPN not specified,
+C13,1,10 µF,Capacitor_SMD:C_0603_1608Metric,Unpolarized capacitor,,,Yes,MPN not specified,Regulator input: check voltage rating and effective capacitance at VBUS.
+C14,1,10 µF,Capacitor_SMD:C_0603_1608Metric,Unpolarized capacitor,,,Yes,MPN not specified,Regulator output: verify effective capacitance at 3.3 V and ESR against the NCP1117 stability requirements.
+"C15, C16",2,33 pF,Capacitor_SMD:C_0402_1005Metric,Unpolarized capacitor,,,Yes,MPN not specified,Installed design value; confirm against the selected Y1 load capacitance before ordering.
+D1,1,WS2812B,LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,RGB LED with integrated controller,,,Yes,MPN not specified,Choose a revision rated for the actual 3.3 V rail; verify the four-pad pinout.
+J1,1,USB_C_Receptacle_USB2.0_14P,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,USB 2.0-only 14P Type-C Receptacle connector,,,Yes,MPN not specified,"Match the HRO TYPE-C-31-M-12 land pattern, shell stakes and alignment pegs."
+"J2, J4, J6",3,Conn_01x10,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,"Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)",,,Yes,MPN not specified,
+"J7, J8",2,Conn_01x05,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,"Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)",,,Yes,MPN not specified,
+"R1, R2",2,5.1 kΩ,Resistor_SMD:R_0402_1005Metric,Resistor,,,Yes,MPN not specified,
+"R3, R4",2,27 Ω,Resistor_SMD:R_0402_1005Metric,Resistor,,,Yes,MPN not specified,
+"R5, R7",2,1 kΩ,Resistor_SMD:R_0402_1005Metric,Resistor,,,Yes,MPN not specified,
+R6,1,10 kΩ,Resistor_SMD:R_0402_1005Metric,Resistor,,,Yes,MPN not specified,
+SW1,1,SW_Push,Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK,"Push button switch, generic, two pins",,,Yes,MPN not specified,Match the Alps SKRK land pattern and actuator height.
+U1,1,RP2040,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,A microcontroller by Raspberry Pi,,,Yes,MPN not specified,
+U2,1,NCP1117-3.3_SOT223,Package_TO_SOT_SMD:SOT-223-3_TabPin2,"1A Low drop-out regulator, Fixed Output 3.3V, SOT-223",,,Yes,MPN not specified,Fixed 3.3 V; tab is output (pin 2). Qualify together with C14.
+U3,1,W25Q16JVSS,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,"16Mbit / 2MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)",,,Yes,MPN not specified,Select the 208 mil SOIC-8 package for this footprint.
+Y1,1,12 MHz,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,"Four pin crystal, GND on pins 2 and 4",,,Yes,MPN not specified,"Select a passive 12 MHz crystal. Match load capacitance, ESR and drive level; case pads are 2 and 4."
