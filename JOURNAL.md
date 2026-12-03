@@ -120,3 +120,22 @@ https://lapse.hackclub.com/timelapse/1leFL7pooTw6
 **Total time spent: 35 minutes **
 
 
+#November 23: Fixed Footprint Errors
+Turns out I was using the incorrectly sized capacitors all along. So, I resolved footprint and upgraded the PCB accordingly 
+
+https://lapse.hackclub.com/timelapse/iPWIjJbky0l7
+<img width="1732" height="1007" alt="image" src="https://github.com/user-attachments/assets/9cef95d5-12ec-40cc-a411-d1a08e5209ae" />
+
+**Total time spent: 35 minutes **
+
+
+#November 26: Finishing touches
+I made some finishing touches, rerouted the capacitors because Claude advised me that the traces were a bit too long unnecessarily.
+I finished it today and OMG it looks so cool!!!
+
+https://lapse.hackclub.com/timelapse/wgSfATKROQsB
+<img width="617" height="641" alt="image" src="https://github.com/user-attachments/assets/dabbc9ee-5483-42eb-8b96-80151a9564d8" />
+
+**Total time spent: 15 minutes **
+
+
