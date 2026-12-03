@@ -130,7 +130,7 @@ https://lapse.hackclub.com/timelapse/iPWIjJbky0l7
 
 
 #November 26: Finishing touches
-I made some finishing touches, rerouted the capacitors because Claude advised me that the traces were a bit too long unnecessarily.
+I made some finishing touches, rerouted the capacitors because Claude advised me that the traces were a bit too long unnecessarily and they were all connected to the same pins.
 I finished it today and OMG it looks so cool!!!
 
 https://lapse.hackclub.com/timelapse/wgSfATKROQsB
