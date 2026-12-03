@@ -74,6 +74,7 @@ The PCB looked too messy, it was impossible to wire the decoupling capactiors th
 https://lapse.hackclub.com/timelapse/Z7_MtLKy0lnf
 <img width="1733" height="1007" alt="image" src="https://github.com/user-attachments/assets/474705af-0e79-4383-a290-886954b02ec5" />
 
+**Total time spent: 40 minutes**
 
 #November 16: PCB - PCB GPIO Progress
 I was unable to route the PCB with just too layers and so I had to reroute it in a different layout T_T
