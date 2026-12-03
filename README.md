@@ -1,2 +1,2 @@
 # Cornerstone
-A custom devboard built with an RP2040
+A custom devboard built with an RP2040!
