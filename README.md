@@ -25,7 +25,7 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 - Two 33pf capacitors for the oscillator (The value of these capacitors depend on the clock specification)
 - Flash
 - Eight 0.1uf decoupling capacitors and one 1uf capacitor is distributed between 3v3 and GND to smoothen the  3v3power signals
-- Two 0.1uf decoupling capacitors and one 1 uf capacitor are distributed between the 1v1 and GND rail for supply decoupling the 1v1 signal(the RP2040 uses a 3v3 supply, however the internal voltage regulator steps it down apas the RP2040's cores run on lesser power)
+- Two 0.1uf decoupling capacitors and one 1 uf capacitor are distributed between the 1v1 and GND rail for supply decoupling the 1v1 signal(the RP2040 uses a 3v3 supply, however, it's internal regulator generates approximately 1.1 V for its internal core circuitry)
 - Two 5.1k resistors to pull down the CC pins(this is required for Type-C)
 - An NCP 1117 3v3 in SOT 223 package, This is an LDO and can help in power dissipation without making board go kaboom
 - Two 10uf bulk capacitors to handle the high voltage ripples while stepping down the voltage
