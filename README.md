@@ -29,3 +29,56 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 - Two 5.1k resistors to pull down the CC pins(this is required for Type-C)
 - An NCP 1117 3v3 in SOT 223 package to step down the power supply to 3v3 (what we need)
 - Two 10uf bulk capacitors to handle the high voltage ripples while stepping down the voltage
+
+
+# PCB Design and Schematics
+
+
+
+
+
+
+
+
+
+
+
+# Pinout
+
+
+
+
+
+
+
+
+
+
+
+# Setting up 
+
+
+
+
+
+
+
+
+
+
+
+
+# Images
+
+
+
+
+
+
+
+
+
+
+
+# References and Credits
+
