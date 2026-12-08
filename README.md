@@ -7,7 +7,7 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 
 
 # Features
-*An RP2040 as the main SoC
-*GPIO pins
-*An WS2812 RGB LED for lighting up your boring projects!
+- An RP2040 as the main SoC
+- GPIO pins
+- An WS2812 RGB LED for lighting up your boring projects!
 "Octagonal form which looks cool and is compact!"
