@@ -17,9 +17,10 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 # Specifications 
 
 - RP2040
+- An USB-C receptacle for programming and power
 - Crystal Oscillator 
 - Flash
 - eight 0.1uf decoupling capacitors and one 1uf capacitor between 3v3 and GND to smoothen the power signals
 - two 0.1uf decoupling capacitors and one 1 ur capacitor between the 1v1 and GND rail to smoothen out the 1v1 signal(the RP2040 uses a 3v3 supply, however the internal voltage regulator steps it down to 1v1 because it is more efficient)
-
+- Two 5.1k resistors to pull down the CC pins(this is required for Type-C)
 
