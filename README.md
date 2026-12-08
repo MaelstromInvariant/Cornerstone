@@ -5,6 +5,9 @@ This is a custom dev board built around an RP2040 in an octagonal form factor wi
 It can be programmed to control hardware and perform calculations!
 I built this because I thought it'd be cool to have my own MCU board to my name :D
 
+# Platforms Used
+- KiCAD(for schematics and PCB routing)
+
 
 # Features
 - An RP2040 as the main SoC
@@ -18,7 +21,8 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 
 - RP2040
 - An USB-C receptacle for programming and power
-- Crystal Oscillator 
+- A 12MHz crystal oscillator for the clock
+- Two 33pf capacitors for the oscillator (the capacitance of these capacitors depends on the footprint you use, if you use the Pico oscillator you will need two 15pf capacitors)
 - Flash
 - eight 0.1uf decoupling capacitors and one 1uf capacitor between 3v3 and GND to smoothen the power signals
 - two 0.1uf decoupling capacitors and one 1 ur capacitor between the 1v1 and GND rail to smoothen out the 1v1 signal(the RP2040 uses a 3v3 supply, however the internal voltage regulator steps it down to 1v1 because it is more efficient)
