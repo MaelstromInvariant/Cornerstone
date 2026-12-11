@@ -37,6 +37,7 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 # PCB Design and Schematics
 
 
+<img width="1532" height="827" alt="image" src="https://github.com/user-attachments/assets/d50e9098-209d-4a03-a5c2-935734dfc04e" />
 
 
 
@@ -48,6 +49,7 @@ I built this because I thought it'd be cool to have my own MCU board to my name 
 
 # Pinout
 
+<img width="798" height="817" alt="image" src="https://github.com/user-attachments/assets/fb1bbdc8-1c72-4328-8653-845ce07d7d3f" />
 
 
 
